@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const CHAT_NAME = "Situationship (Margin 1, By a Hair)";
+const CHAT_NAME = "situationship 💔 (it rates me 1-5)";
 
 const MAX_CHARS = 140;
 
